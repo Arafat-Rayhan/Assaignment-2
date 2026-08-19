@@ -4,19 +4,18 @@ function isElevatorSafe(weights) {
   if (!Array.isArray(weights)) {
     return "Invalid";
   }
+ let totalWeight = 0;
+ for(const weight of weights){
+  totalWeight +=  weight;
+ }
 
-  // Variable to store total weight
-  let totalWeight = 0;
 
-  // Add every person's weight
-  for (let i = 0; i < weights.length; i++) {
-    totalWeight = totalWeight + weights[i];
-  }
-
-  // Check if total weight is safe
-  if (totalWeight <= 800) {
+  if (totalWeight <= 400) {
     return true;
   } else {
     return false;
   }
 }
+
+const arrayOfWeight=[32,12,23,43,];
+console.log(isElevatorSafe(arrayOfWeight));

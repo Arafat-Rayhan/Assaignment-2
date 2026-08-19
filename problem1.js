@@ -21,6 +21,4 @@ function matchWinner(teamAGoals, teamBGoals) {
 }
 
 
-// const a = 5;
-// const b = '5';
-// console.log(matchResult(a,b));
+ 
