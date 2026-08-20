@@ -1,22 +1,17 @@
-function isElevatorSafe(weights) {
+ function calculateAiCost(tokensUsed) {
+ if(typeof tokensUsed !=='number' || tokensUsed<=0){
+  return 'Invalid'
+ }
+ const rateOfToken = 5;
+ const startCount = tokensUsed - 500;
+ const tokenForMoney = startCount / 100;
+ const forRate = Math.floor(tokenForMoney);
+ const cost = forRate * rateOfToken;
+ return cost;
 
-  // Check if the input is an array
-  if (!Array.isArray(weights)) {
-    return "Invalid";
-  }
-
-  // Variable to store total weight
-  let totalWeight = 0;
-
-  // Add every person's weight
-  for (let i = 0; i < weights.length; i++) {
-    totalWeight = totalWeight + weights[i];
-  }
-
-  // Check if total weight is safe
-  if (totalWeight <= 800) {
-    return true;
-  } else{
-    return false;
-  }
 }
+
+
+
+const used = 687;
+console.log(calculateAiCost(used));
