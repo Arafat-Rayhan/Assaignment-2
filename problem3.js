@@ -13,5 +13,5 @@
 
 
 
-const used = 687;
-console.log(calculateAiCost(used));
+// const used = 687;
+// console.log(calculateAiCost(used));

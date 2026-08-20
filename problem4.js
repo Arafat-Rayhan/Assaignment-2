@@ -17,3 +17,7 @@ function topRatedRestaurant(restaurants) {
     
     return topRestaurant.name.toUpperCase();
 }
+
+
+// const restaurants =[{name :'sultan kabab khow',rating:7.3},{name :'kamal',rating:5.6}];
+// console.log(topRatedRestaurant(restaurants));
